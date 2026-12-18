@@ -1,0 +1,12 @@
+# Preserve the byte hashes in protocol.json and the three run headers.
+# protocol.json uses CRLF; cases.json and the trial files use LF.
+*.json -text
+*.jsonl -text
+*.excalidraw text eol=lf
+*.py text eol=crlf
+*.md text eol=lf
+*.txt text eol=lf
+*.png binary
+*.pdf binary
+.gitattributes text eol=lf
+.gitignore text eol=lf

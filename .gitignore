@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.gguf
+*.zip
+engine/
+*.jsonl
+!gemma12.jsonl
+!gemma31.jsonl
+!qwen27.jsonl
+my-*.json

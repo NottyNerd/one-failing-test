@@ -1,0 +1,342 @@
+{
+  "models": [
+    {
+      "model": "gemma-4-12B-it-Q4_0.gguf",
+      "weight_bytes": 7219673216,
+      "peak_working_set_bytes": 7910952960,
+      "load_seconds": 4.64,
+      "code": {
+        "n": 15,
+        "hits": 9,
+        "percent": 60.0,
+        "input_tokens": 2429,
+        "output_tokens": 34,
+        "seconds_total": 238.078,
+        "seconds_median": 15.578,
+        "incomplete": [],
+        "unparseable": []
+      },
+      "test": {
+        "n": 15,
+        "hits": 9,
+        "percent": 60.0,
+        "input_tokens": 3022,
+        "output_tokens": 34,
+        "seconds_total": 283.844,
+        "seconds_median": 16.391,
+        "incomplete": [],
+        "unparseable": []
+      },
+      "gains": [
+        "hanoi"
+      ],
+      "losses": [
+        "subsequences"
+      ],
+      "lift_pp": 0.0,
+      "tasks": {
+        "bucketsort": {
+          "gold": 7,
+          "code": 7,
+          "test": 7
+        },
+        "get_factors": {
+          "gold": 10,
+          "test": 8,
+          "code": 4
+        },
+        "hanoi": {
+          "gold": 6,
+          "code": 5,
+          "test": 6
+        },
+        "is_valid_parenthesization": {
+          "gold": 12,
+          "test": 12,
+          "code": 12
+        },
+        "knapsack": {
+          "gold": 12,
+          "code": 12,
+          "test": 12
+        },
+        "kth": {
+          "gold": 12,
+          "test": 11,
+          "code": 11
+        },
+        "lcs_length": {
+          "gold": 9,
+          "code": 9,
+          "test": 9
+        },
+        "levenshtein": {
+          "gold": 6,
+          "test": 6,
+          "code": 6
+        },
+        "lis": {
+          "gold": 14,
+          "code": 12,
+          "test": 12
+        },
+        "max_sublist_sum": {
+          "gold": 7,
+          "test": 7,
+          "code": 7
+        },
+        "next_permutation": {
+          "gold": 6,
+          "code": 4,
+          "test": 4
+        },
+        "pascal": {
+          "gold": 6,
+          "test": 6,
+          "code": 6
+        },
+        "possible_change": {
+          "gold": 5,
+          "code": 9,
+          "test": 9
+        },
+        "sieve": {
+          "gold": 4,
+          "test": 4,
+          "code": 4
+        },
+        "subsequences": {
+          "gold": 3,
+          "code": 3,
+          "test": 6
+        }
+      }
+    },
+    {
+      "model": "gemma-4-31B-it-Q4_0.gguf",
+      "weight_bytes": 17651018272,
+      "peak_working_set_bytes": 19134300160,
+      "load_seconds": 9.188,
+      "code": {
+        "n": 15,
+        "hits": 14,
+        "percent": 93.33,
+        "input_tokens": 2429,
+        "output_tokens": 35,
+        "seconds_total": 482.797,
+        "seconds_median": 33.187,
+        "incomplete": [],
+        "unparseable": []
+      },
+      "test": {
+        "n": 15,
+        "hits": 14,
+        "percent": 93.33,
+        "input_tokens": 3022,
+        "output_tokens": 35,
+        "seconds_total": 580.391,
+        "seconds_median": 38.14,
+        "incomplete": [],
+        "unparseable": []
+      },
+      "gains": [],
+      "losses": [],
+      "lift_pp": 0.0,
+      "tasks": {
+        "bucketsort": {
+          "gold": 7,
+          "code": 7,
+          "test": 7
+        },
+        "get_factors": {
+          "gold": 10,
+          "test": 10,
+          "code": 10
+        },
+        "hanoi": {
+          "gold": 6,
+          "code": 6,
+          "test": 6
+        },
+        "is_valid_parenthesization": {
+          "gold": 12,
+          "test": 12,
+          "code": 12
+        },
+        "knapsack": {
+          "gold": 12,
+          "code": 12,
+          "test": 12
+        },
+        "kth": {
+          "gold": 12,
+          "test": 12,
+          "code": 12
+        },
+        "lcs_length": {
+          "gold": 9,
+          "code": 9,
+          "test": 9
+        },
+        "levenshtein": {
+          "gold": 6,
+          "test": 6,
+          "code": 6
+        },
+        "lis": {
+          "gold": 14,
+          "code": 14,
+          "test": 14
+        },
+        "max_sublist_sum": {
+          "gold": 7,
+          "test": 7,
+          "code": 7
+        },
+        "next_permutation": {
+          "gold": 6,
+          "code": 6,
+          "test": 6
+        },
+        "pascal": {
+          "gold": 6,
+          "test": 6,
+          "code": 6
+        },
+        "possible_change": {
+          "gold": 5,
+          "code": 9,
+          "test": 8
+        },
+        "sieve": {
+          "gold": 4,
+          "test": 4,
+          "code": 4
+        },
+        "subsequences": {
+          "gold": 3,
+          "code": 3,
+          "test": 3
+        }
+      }
+    },
+    {
+      "model": "Qwen3.8-27B-Q4_0.gguf",
+      "weight_bytes": 15476885824,
+      "peak_working_set_bytes": 15486713856,
+      "load_seconds": 5.157,
+      "code": {
+        "n": 15,
+        "hits": 10,
+        "percent": 66.67,
+        "input_tokens": 2275,
+        "output_tokens": 34,
+        "seconds_total": 373.843,
+        "seconds_median": 22.547,
+        "incomplete": [],
+        "unparseable": []
+      },
+      "test": {
+        "n": 15,
+        "hits": 10,
+        "percent": 66.67,
+        "input_tokens": 2872,
+        "output_tokens": 34,
+        "seconds_total": 447.267,
+        "seconds_median": 29.141,
+        "incomplete": [],
+        "unparseable": []
+      },
+      "gains": [],
+      "losses": [],
+      "lift_pp": 0.0,
+      "tasks": {
+        "bucketsort": {
+          "gold": 7,
+          "code": 7,
+          "test": 7
+        },
+        "get_factors": {
+          "gold": 10,
+          "test": 8,
+          "code": 8
+        },
+        "hanoi": {
+          "gold": 6,
+          "code": 6,
+          "test": 6
+        },
+        "is_valid_parenthesization": {
+          "gold": 12,
+          "test": 12,
+          "code": 12
+        },
+        "knapsack": {
+          "gold": 12,
+          "code": 12,
+          "test": 12
+        },
+        "kth": {
+          "gold": 12,
+          "test": 12,
+          "code": 12
+        },
+        "lcs_length": {
+          "gold": 9,
+          "code": 9,
+          "test": 9
+        },
+        "levenshtein": {
+          "gold": 6,
+          "test": 6,
+          "code": 6
+        },
+        "lis": {
+          "gold": 14,
+          "code": 12,
+          "test": 12
+        },
+        "max_sublist_sum": {
+          "gold": 7,
+          "test": 7,
+          "code": 7
+        },
+        "next_permutation": {
+          "gold": 6,
+          "code": 6,
+          "test": 6
+        },
+        "pascal": {
+          "gold": 6,
+          "test": 8,
+          "code": 7
+        },
+        "possible_change": {
+          "gold": 5,
+          "code": 9,
+          "test": 8
+        },
+        "sieve": {
+          "gold": 4,
+          "test": 4,
+          "code": 4
+        },
+        "subsequences": {
+          "gold": 3,
+          "code": 6,
+          "test": 6
+        }
+      }
+    }
+  ],
+  "gemma12_test_minus_other_hits": {
+    "gemma-4-31B-it-Q4_0.gguf": {
+      "code": -5,
+      "test": -5
+    },
+    "Qwen3.8-27B-Q4_0.gguf": {
+      "code": -1,
+      "test": -1
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_file_sha256": "5a651af0e07c87f704848429b3320a823f21f1bed0c765ee1436c2dc9fa23f1c",
+  "scope": "All 15 eligible QuixBugs Python functions. One request per cell for each of three GGUFs. No retries, no prompt tuning after outcomes.",
+  "models": ["gemma-4-12B-it-Q4_0.gguf", "gemma-4-31B-it-Q4_0.gguf", "Qwen3.8-27B-Q4_0.gguf"],
+  "selection": "Pinned upstream JSON tasks; no while loops, nested functions or generators; exclude gcd (non-progress), longest_common_subsequence (nonunique output), quicksort (either partition can take duplicates). Require one physical line replacement at a statement start, verified reference and first reproducible failure. See prepare.py and cases.json for the exact audit trail.",
+  "ordering": "Alphabetical tasks, adjacent paired conditions. Code first on zero-based even indices, test first on odd. Independent requests with no history or cache. One loaded model at a time.",
+  "prompt": "One line in this Python function contains a logic error. Which original line is most likely faulty? Reply with only its line number.\n\n{code}",
+  "suffix": "\n\nFailing test (JSON):\nArguments: {args}\nExpected: {expected}\nActual: {actual}",
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 32,
+    "cache_prompt": false,
+    "grammar": "root ::= [0-9]{1,4}",
+    "chat_template_kwargs": {"enable_thinking": false}
+  },
+  "server": [
+    "--host", "127.0.0.1", "--port", "18462", "--alias", "local-pilot",
+    "-ngl", "0", "-np", "1", "-c", "1024", "-b", "256", "-ub", "128",
+    "-t", "8", "-tb", "8", "--poll", "0", "--prio", "-1",
+    "--no-repack", "--offline", "--no-mmproj", "--no-ui", "--no-slots",
+    "--cache-ram", "0", "--no-context-shift", "--reasoning", "off", "--cors-origins", "localhost"
+  ],
+  "score": "Exact top-1 original reference line. Only a stopped completion containing 1-4 ASCII digits after trimming, parsed as a decimal integer, can match. Errors, truncations, blanks, other text and out-of-range guesses are misses. Report gains and losses by task and the 12B-with-test gap against each larger configuration in both conditions. Descriptive only."
+}
